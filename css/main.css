@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../images/back.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dom-box {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(3px);
+}
+.dom-box:hover{
+    background: rgb(164, 173, 255);
+    box-shadow: 5px 5px 5px rgb(0, 255, 234);
+    backdrop-filter: blur(2px);
+}
+.number {
+    font-size: 60px;
+    color: rgb(21, 0, 255);
+}
+
+.buttons button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ayir {
+    background: #fb00ffe9;
+    color: rgb(0, 13, 255);
+}
+
+
+
+.ayir:hover {
+    background: #ff0000e9;
+    color: rgb(218, 244, 250);
+    box-shadow: 0 0 7px rgb(0, 140, 255);
+}
+
+.sub {
+    background: rgb(179, 0, 255);
+    color: azure;
+}
+
+.sub:hover {
+    background: #00ff1aff;
+    color: blueviolet;
+    box-shadow: 0 0 7px rgb(0, 255, 234);
+}
+
+
+.qowiw {
+    background: rgb(0, 255, 255);
+    color: azure;
+}
+
+.qowiw:hover {
+    background: rgb(0, 30, 255);
+    color: rgb(255, 0, 183);
+    box-shadow: 0 0 7px rgb(0, 255, 234);
+}
